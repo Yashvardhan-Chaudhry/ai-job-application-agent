@@ -1,55 +1,29 @@
-# Prerequisites
-*.d
+# === SECRETS — DO NOT COMMIT ===
+.env
+.env.local
+.env.*.local
+credentials.json
+client_secret*.json
+token.json
+*_credentials.json
+service-account*.json
 
-# Object files
-*.o
-*.ko
-*.obj
-*.elf
+# === API Keys ===
+*.key
+secrets/
+config/secrets.*
 
-# Linker output
-*.ilk
-*.map
-*.exp
+# === n8n local data ===
+.n8n/
+n8n-data/
 
-# Precompiled Headers
-*.gch
-*.pch
+# === OS / Editor junk ===
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
 
-# Libraries
-*.lib
-*.a
-*.la
-*.lo
-
-# Shared objects (inc. Windows DLLs)
-*.dll
-*.so
-*.so.*
-*.dylib
-
-# Executables
-*.exe
-*.out
-*.app
-*.i*86
-*.x86_64
-*.hex
-
-# Debug files
-*.dSYM/
-*.su
-*.idb
-*.pdb
-
-# Kernel Module Compile Results
-*.mod*
-*.cmd
-.tmp_versions/
-modules.order
-Module.symvers
-Mkfile.old
-dkms.conf
-
-# debug information files
-*.dwo
+# === Logs ===
+*.log
+logs/
